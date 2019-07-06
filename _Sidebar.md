@@ -1,9 +1,9 @@
 <details>
-<summary>Heading</summary>
+<summary>[Home](/home)</summary>
 
-+ markdown list 1
-    + nested list 1
-    + nested list 2
-+ markdown list 2
++ [Hardware](/hardware)
+    + [Raspberry Pi](Raspberry Pi)
+    + [Ethernet Switch](Ethernet Switch)
++ [Software](/Setup)
 
 </details>
