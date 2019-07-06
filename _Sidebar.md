@@ -1,9 +1,10 @@
 <details>
-<summary>[Home](/home)</summary>
+<summary>[Home](/pramalin/quarkus-raspberry-pi/home)</summary>
 
-+ [Hardware](/hardware)
-    + [Raspberry Pi](Raspberry Pi)
-    + [Ethernet Switch](Ethernet Switch)
-+ [Software](/Setup)
++ [Hardware](/pramalin/quarkus-raspberry-pi/hardware)
+    + [Raspberry Pi](/pramalin/quarkus-raspberry-pi/Raspberry Pi)
+    + [Ethernet Switch](/pramalin/quarkus-raspberry-pi/Ethernet Switch)
++ [Software](/pramalin/quarkus-raspberry-pi/Setup)
+    + [OS](/pramalin/quarkus-raspberry-pi/OS)
 
 </details>
