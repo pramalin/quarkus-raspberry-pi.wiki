@@ -1,5 +1,5 @@
 <details>
-<summary>[Home](/pramalin/quarkus-raspberry-pi/home)</summary>
+<summary>Menu</summary>
 
 + [Hardware](/pramalin/quarkus-raspberry-pi/hardware)
     + [Raspberry Pi](/pramalin/quarkus-raspberry-pi/Raspberry Pi)
